@@ -38,12 +38,14 @@
     "@tailwindcss/typography": "^0.5.20",
     "@types/lodash.kebabcase": "^4.1.9",
     "@typescript-eslint/parser": "^8.72.1",
+    "entities": "^9.0.0",
     "eslint": "^10.14.0",
     "eslint-plugin-astro": "^3.2.1",
     "pagefind": "^1.6.0",
     "prettier": "3.9.10",
     "prettier-plugin-astro": "0.14.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
+    "subset-font": "^2.10.0",
     "typescript": "^6.0.3"
   }
 }

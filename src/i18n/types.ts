@@ -26,6 +26,7 @@ export interface UIStrings {
     page: string;
   };
   home: {
+    more: string;
     featured: string;
     recentPosts: string;
     allPosts: string;
@@ -54,6 +55,7 @@ export interface UIStrings {
     searchDesc: string;
   };
   a11y: {
+    moreAboutMe: string;
     choosePalette: string;
     skipToContent: string;
     /** Optional until v8, so older locale files still type-check. */

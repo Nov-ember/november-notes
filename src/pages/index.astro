@@ -31,14 +31,44 @@ const homePath = getRelativeLocaleUrl(locale, "");
     data-home-path={homePath}
     class="app-layout my-1"
   >
-    <section id="hero" class="border-border border-b pt-8 pb-6">
-      <h1 class="my-4 inline-block text-3xl font-bold sm:my-8 sm:text-4xl">
-        Nov
-      </h1>
-
-      <p>
-        你好，我是 Nov。在 November Notes 里随便写写，随缘更新。
-      </p>
+    <section
+      id="hero"
+      class="border-border flex min-h-[210px] items-center justify-between gap-4 border-b pt-0.5 max-[471px]:min-h-[205px]"
+    >
+      <div>
+        <h1 class="text-[min(1.9375rem,6vw)] leading-[1.35] font-semibold">
+          你好，我是 <strong class="text-accent relative inline-block font-bold"
+            >Nov<svg
+              class="absolute -bottom-[0.18em] -left-[7%] w-[114%]"
+              viewBox="0 0 72 10"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M2 7Q24 .5 69 3.3" stroke-width="2.4"></path>
+              <path d="M29 7.9Q47 5 64 6.2" opacity=".48" stroke-width="1.4"
+              ></path>
+            </svg></strong
+          >。
+        </h1>
+        <p
+          class="mt-[19px] text-[clamp(0.875rem,2.1vw,1rem)] leading-[1.9] text-pretty max-[471px]:mt-[15px] max-[471px]:text-[0.8125rem] max-[471px]:leading-[1.85]"
+        >
+          这里随缘更新。
+        </p>
+      </div>
+      <LinkButton
+        href={getRelativeLocaleUrl(locale, "about")}
+        aria-label={t.a11y.moreAboutMe}
+        class="focus-outline text-muted-foreground min-h-11 shrink-0 text-sm sm:text-base"
+      >
+        {t.home.more}
+        <IconArrowRight
+          aria-hidden="true"
+          class="inline-block rtl:-rotate-180"
+        />
+      </LinkButton>
     </section>
 
     {

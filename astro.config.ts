@@ -16,6 +16,7 @@ import {
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import { rehypeTableWrapper } from "./src/utils/rehypeTableWrapper";
+import { subsetMapleFonts } from "./src/utils/subsetMapleFonts";
 import {
   inlineTocDeprecation,
   rehypeInlineToc,
@@ -32,6 +33,7 @@ export default defineConfig({
         config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
     }),
     inlineTocDeprecation(),
+    subsetMapleFonts(),
   ],
   i18n: {
     locales: ["en", "zh-CN"],

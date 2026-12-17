@@ -27,6 +27,7 @@ export default {
     page: "Page",
   },
   home: {
+    more: "More",
     featured: "Featured",
     recentPosts: "Recent Posts",
     allPosts: "All Posts",
@@ -55,6 +56,7 @@ export default {
     searchDesc: "Search any article ...",
   },
   a11y: {
+    moreAboutMe: "More about me",
     choosePalette: "Choose palette",
     skipToContent: "Skip to content",
     skipTableOfContents: "Skip table of contents",

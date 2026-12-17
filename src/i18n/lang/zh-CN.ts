@@ -27,6 +27,7 @@ export default {
     page: "页",
   },
   home: {
+    more: "更多",
     featured: "精选文章",
     recentPosts: "最新文章",
     allPosts: "全部文章",
@@ -55,6 +56,7 @@ export default {
     searchDesc: "Search any article ...",
   },
   a11y: {
+    moreAboutMe: "更多关于我的信息",
     choosePalette: "选择配色",
     skipToContent: "跳转到正文",
     skipTableOfContents: "跳过目录",

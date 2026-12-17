@@ -1,3 +1,5 @@
+import { defaultPalette, palettes } from "@/data/palettes";
+
 const THEME_KEY = "theme";
 const LIGHT = "light";
 const DARK = "dark";
@@ -18,9 +20,11 @@ function savePreference(key: string, value: string): void {
   }
 }
 
-const palettes = ["nord", "catppuccin", "gruvbox", "everforest"];
-const initialPalette = document.documentElement.dataset.palette ?? "nord";
-let paletteValue = palettes.includes(initialPalette) ? initialPalette : "nord";
+const initialPalette =
+  document.documentElement.dataset.palette ?? defaultPalette;
+let paletteValue = Object.hasOwn(palettes, initialPalette)
+  ? initialPalette
+  : defaultPalette;
 
 function getPreferredTheme(): string {
   const stored = readPreference(THEME_KEY);
@@ -68,7 +72,7 @@ function setup(): void {
       const input = event.target;
       if (!(input instanceof HTMLInputElement) || input.name !== "palette")
         return;
-      if (!palettes.includes(input.value)) return;
+      if (!Object.hasOwn(palettes, input.value)) return;
       paletteValue = input.value;
       savePreference("palette", paletteValue);
       reflect();

@@ -1,6 +1,7 @@
 ---
 import { Font } from "astro:assets";
 import { ClientRouter } from "astro:transitions";
+import { defaultPalette, palettes } from "@/data/palettes";
 import { getAssetPath } from "@/utils/withBase";
 import config from "@/config";
 import "@/styles/global.css";
@@ -26,6 +27,7 @@ const rssHref = getAssetPath("rss.xml");
 <html
   dir={site.dir ?? "ltr"}
   lang={Astro.currentLocale ?? site.lang}
+  data-palette={defaultPalette}
   class="overflow-y-scroll scroll-smooth"
 >
   <head>
@@ -71,18 +73,17 @@ const rssHref = getAssetPath("rss.xml");
       Inline FOUC-prevention script: sets data-theme on <html> before
       the browser paints. Runs synchronously, no defer/async.
     -->
-    <script is:inline>
+    <script
+      is:inline
+      define:vars={{ defaultPalette, paletteOptions: Object.keys(palettes) }}
+    >
       (function () {
         let stored = null;
-        let palette = "nord";
+        let palette = defaultPalette;
         try {
           stored = localStorage.getItem("theme");
           const storedPalette = localStorage.getItem("palette");
-          if (
-            storedPalette === "catppuccin" ||
-            storedPalette === "gruvbox" ||
-            storedPalette === "everforest"
-          ) {
+          if (paletteOptions.includes(storedPalette)) {
             palette = storedPalette;
           }
         } catch {

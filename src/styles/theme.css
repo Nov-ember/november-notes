@@ -8,11 +8,33 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
   --font-app: var(--font-maple-mono);
+  --font-title: "MV Boli", "Segoe Print", cursive;
+}
+
+/* Catppuccin Latte (light) and Mocha (dark). */
+:root,
+[data-theme="light"] {
+  --background: #eff1f5;
+  --foreground: #4c4f69;
+  --accent: #8839ef;
+  --accent-foreground: #eff1f5;
+  --muted: #e6e9ef;
+  --muted-foreground: #5c5f77;
+  --border: #ccd0da;
+}
+
+[data-theme="dark"] {
+  --background: #1e1e2e;
+  --foreground: #cdd6f4;
+  --accent: #cba6f7;
+  --accent-foreground: #1e1e2e;
+  --muted: #313244;
+  --muted-foreground: #bac2de;
+  --border: #45475a;
 }
 
 /* Nord light: Snow Storm background, Polar Night text. */
-:root,
-[data-theme="light"] {
+[data-palette="nord"] {
   --background: #eceff4;
   --foreground: #2e3440;
   /* Darkened nord10 for readable links on the light background. */
@@ -23,76 +45,13 @@
   --border: #d8dee9;
 }
 
-/* Nord dark: Polar Night background, Snow Storm text, Frost accent. */
-[data-theme="dark"] {
-  --background: #2e3440;
+/* Nord dark with a deeper shade of Polar Night. */
+[data-palette="nord"][data-theme="dark"] {
+  --background: #272d38;
   --foreground: #eceff4;
   --accent: #88c0d0;
   --accent-foreground: #2e3440;
   --muted: #3b4252;
   --muted-foreground: #d8dee9;
   --border: #434c5e;
-}
-
-/* Catppuccin Latte (light) and Mocha (dark). */
-[data-palette="catppuccin"] {
-  --background: #eff1f5;
-  --foreground: #4c4f69;
-  --accent: #8839ef;
-  --accent-foreground: #eff1f5;
-  --muted: #e6e9ef;
-  --muted-foreground: #5c5f77;
-  --border: #ccd0da;
-}
-
-[data-palette="catppuccin"][data-theme="dark"] {
-  --background: #1e1e2e;
-  --foreground: #cdd6f4;
-  --accent: #cba6f7;
-  --accent-foreground: #1e1e2e;
-  --muted: #313244;
-  --muted-foreground: #bac2de;
-  --border: #45475a;
-}
-
-/* Gruvbox: medium contrast, faded orange in light and bright orange in dark. */
-[data-palette="gruvbox"] {
-  --background: #fbf1c7;
-  --foreground: #3c3836;
-  --accent: #af3a03;
-  --accent-foreground: #fbf1c7;
-  --muted: #ebdbb2;
-  --muted-foreground: #665c54;
-  --border: #d5c4a1;
-}
-
-[data-palette="gruvbox"][data-theme="dark"] {
-  --background: #282828;
-  --foreground: #ebdbb2;
-  --accent: #fe8019;
-  --accent-foreground: #282828;
-  --muted: #3c3836;
-  --muted-foreground: #bdae93;
-  --border: #504945;
-}
-
-/* Everforest medium. Darken light-mode green and secondary text for readability. */
-[data-palette="everforest"] {
-  --background: #fdf6e3;
-  --foreground: #5c6a72;
-  --accent: #667600;
-  --accent-foreground: #fdf6e3;
-  --muted: #f4f0d9;
-  --muted-foreground: #66756b;
-  --border: #e0dcc7;
-}
-
-[data-palette="everforest"][data-theme="dark"] {
-  --background: #2d353b;
-  --foreground: #d3c6aa;
-  --accent: #a7c080;
-  --accent-foreground: #2d353b;
-  --muted: #343f44;
-  --muted-foreground: #9da9a0;
-  --border: #475258;
 }
