@@ -2,6 +2,7 @@ import type { ImageMetadata } from "astro";
 
 // 添加头像后，在这里导入，例如：
 import hanyeAvatar from "@/assets/images/friends/hanye.png";
+import azusaAvatar from "@/assets/images/friends/azusa.jpg";
 
 export type FriendLink = {
   name: string;
@@ -18,5 +19,11 @@ export const friends: FriendLink[] = [
     url: "https://hanye.netlify.app",
     description: "充满好奇心的学生，不懈造梦的人。",
     avatar: hanyeAvatar,
+  },
+  {
+    name: "朝雾杏沙",
+    url: "https://azusaaa.com",
+    description: "朝雾杏沙的个人博客。",
+    avatar: azusaAvatar,
   },
 ];
